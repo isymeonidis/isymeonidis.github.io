@@ -1,0 +1,5 @@
+# Keep private CV sources and local settings out of the public website
+/CV/
+/index.json
+/.vscode/
+.DS_Store

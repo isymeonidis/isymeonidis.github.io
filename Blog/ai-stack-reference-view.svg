@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 964" width="1200" height="964" font-family="Arial, Helvetica, sans-serif">
+<title>The AI stack reference view</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#102C3A"/></marker></defs>
+<rect width="1200" height="964" fill="#FFFFFF"/>
+<text x="28" y="52.0" font-size="21" fill="#0E6C6A" font-weight="bold"><tspan x="28">Six asset planes</tspan></text>
+<text x="308" y="52.0" font-size="21" fill="#0E6C6A" font-weight="bold"><tspan x="308">Six phases</tspan></text>
+<text x="312" y="88.0" font-size="16" fill="#102C3A" font-weight="bold"><tspan x="312">P1</tspan></text>
+<text x="312" y="110.0" font-size="15.5" fill="#17323E"><tspan x="312">Requirements</tspan></text>
+<text x="456" y="88.0" font-size="16" fill="#102C3A" font-weight="bold"><tspan x="456">P2</tspan></text>
+<text x="456" y="110.0" font-size="15.5" fill="#17323E"><tspan x="456">Threat and</tspan><tspan x="456" dy="19.4">risk analysis</tspan></text>
+<text x="600" y="88.0" font-size="16" fill="#102C3A" font-weight="bold"><tspan x="600">P3</tspan></text>
+<text x="600" y="110.0" font-size="15.5" fill="#17323E"><tspan x="600">Design</tspan></text>
+<text x="744" y="88.0" font-size="16" fill="#102C3A" font-weight="bold"><tspan x="744">P4</tspan></text>
+<text x="744" y="110.0" font-size="15.5" fill="#17323E"><tspan x="744">Implementation</tspan></text>
+<text x="888" y="88.0" font-size="16" fill="#102C3A" font-weight="bold"><tspan x="888">P5</tspan></text>
+<text x="888" y="110.0" font-size="15.5" fill="#17323E"><tspan x="888">Evaluation</tspan></text>
+<text x="1032" y="88.0" font-size="16" fill="#102C3A" font-weight="bold"><tspan x="1032">P6</tspan></text>
+<text x="1032" y="110.0" font-size="15.5" fill="#17323E"><tspan x="1032">Operation and</tspan><tspan x="1032" dy="19.4">reassessment</tspan></text>
+<rect x="28.0" y="162" width="46.0" height="28" rx="5" fill="#EFF6F5" stroke="#D6E4E6" stroke-width="1"/>
+<text x="51" y="181.6" font-size="16" fill="#102C3A" font-weight="bold" text-anchor="middle"><tspan x="51">L5</tspan></text>
+<text x="88" y="182.3" font-size="18" fill="#17323E"><tspan x="88">Human–AI interfaces</tspan></text>
+<rect x="308.0" y="146" width="138.0" height="60" rx="5" fill="#E2F2F1" stroke="#148A88" stroke-width="2"/>
+<circle cx="345.0" cy="176" r="13" fill="#FFFFFF" stroke="#148A88" stroke-width="1.5"/>
+<text x="345" y="180.9" font-size="14" fill="#102C3A" font-weight="bold" text-anchor="middle"><tspan x="345">T</tspan></text>
+<circle cx="377.0" cy="176" r="13" fill="#FFFFFF" stroke="#148A88" stroke-width="1.5"/>
+<text x="377" y="180.9" font-size="14" fill="#102C3A" font-weight="bold" text-anchor="middle"><tspan x="377">C</tspan></text>
+<circle cx="409.0" cy="176" r="13" fill="#FFFFFF" stroke="#148A88" stroke-width="1.5"/>
+<text x="409" y="180.9" font-size="14" fill="#102C3A" font-weight="bold" text-anchor="middle"><tspan x="409">H</tspan></text>
+<rect x="452.0" y="146" width="138.0" height="60" rx="5" fill="#FFFFFF" stroke="#D6E4E6" stroke-width="1"/>
+<rect x="596.0" y="146" width="138.0" height="60" rx="5" fill="#FFFFFF" stroke="#D6E4E6" stroke-width="1"/>
+<rect x="740.0" y="146" width="138.0" height="60" rx="5" fill="#FFFFFF" stroke="#D6E4E6" stroke-width="1"/>
+<rect x="884.0" y="146" width="138.0" height="60" rx="5" fill="#FFFFFF" stroke="#D6E4E6" stroke-width="1"/>
+<rect x="1028.0" y="146" width="138.0" height="60" rx="5" fill="#FFFFFF" stroke="#D6E4E6" stroke-width="1"/>
+<rect x="28.0" y="228" width="46.0" height="28" rx="5" fill="#EFF6F5" stroke="#D6E4E6" stroke-width="1"/>
+<text x="51" y="247.6" font-size="16" fill="#102C3A" font-weight="bold" text-anchor="middle"><tspan x="51">L4</tspan></text>
+<text x="88" y="248.3" font-size="18" fill="#17323E"><tspan x="88">Services and integrations</tspan></text>
+<rect x="308.0" y="212" width="138.0" height="60" rx="5" fill="#FFFFFF" stroke="#D6E4E6" stroke-width="1"/>
+<rect x="452.0" y="212" width="138.0" height="60" rx="5" fill="#FFFFFF" stroke="#D6E4E6" stroke-width="1"/>
+<rect x="596.0" y="212" width="138.0" height="60" rx="5" fill="#FFFFFF" stroke="#D6E4E6" stroke-width="1"/>
+<rect x="740.0" y="212" width="138.0" height="60" rx="5" fill="#FFFFFF" stroke="#D6E4E6" stroke-width="1"/>
+<rect x="884.0" y="212" width="138.0" height="60" rx="5" fill="#FFFFFF" stroke="#D6E4E6" stroke-width="1"/>
+<rect x="1028.0" y="212" width="138.0" height="60" rx="5" fill="#FFFFFF" stroke="#D6E4E6" stroke-width="1"/>
+<rect x="28.0" y="294" width="46.0" height="28" rx="5" fill="#EFF6F5" stroke="#D6E4E6" stroke-width="1"/>
+<text x="51" y="313.6" font-size="16" fill="#102C3A" font-weight="bold" text-anchor="middle"><tspan x="51">L3</tspan></text>
+<text x="88" y="303.1" font-size="18" fill="#17323E"><tspan x="88">Pipelines and</tspan><tspan x="88" dy="22.5">supply chains</tspan></text>
+<rect x="308.0" y="278" width="138.0" height="60" rx="5" fill="#FFFFFF" stroke="#D6E4E6" stroke-width="1"/>
+<rect x="452.0" y="278" width="138.0" height="60" rx="5" fill="#FFFFFF" stroke="#D6E4E6" stroke-width="1"/>
+<rect x="596.0" y="278" width="138.0" height="60" rx="5" fill="#FFFFFF" stroke="#D6E4E6" stroke-width="1"/>
+<rect x="740.0" y="278" width="138.0" height="60" rx="5" fill="#FFFFFF" stroke="#D6E4E6" stroke-width="1"/>
+<rect x="884.0" y="278" width="138.0" height="60" rx="5" fill="#FFFFFF" stroke="#D6E4E6" stroke-width="1"/>
+<rect x="1028.0" y="278" width="138.0" height="60" rx="5" fill="#FFFFFF" stroke="#D6E4E6" stroke-width="1"/>
+<rect x="28.0" y="360" width="46.0" height="28" rx="5" fill="#EFF6F5" stroke="#D6E4E6" stroke-width="1"/>
+<text x="51" y="379.6" font-size="16" fill="#102C3A" font-weight="bold" text-anchor="middle"><tspan x="51">L2</tspan></text>
+<text x="88" y="380.3" font-size="18" fill="#17323E"><tspan x="88">Models</tspan></text>
+<rect x="308.0" y="344" width="138.0" height="60" rx="5" fill="#FFFFFF" stroke="#D6E4E6" stroke-width="1"/>
+<rect x="452.0" y="344" width="138.0" height="60" rx="5" fill="#FFFFFF" stroke="#D6E4E6" stroke-width="1"/>
+<rect x="596.0" y="344" width="138.0" height="60" rx="5" fill="#FFFFFF" stroke="#D6E4E6" stroke-width="1"/>
+<rect x="740.0" y="344" width="138.0" height="60" rx="5" fill="#FFFFFF" stroke="#D6E4E6" stroke-width="1"/>
+<rect x="884.0" y="344" width="138.0" height="60" rx="5" fill="#FFFFFF" stroke="#D6E4E6" stroke-width="1"/>
+<rect x="1028.0" y="344" width="138.0" height="60" rx="5" fill="#FFFFFF" stroke="#D6E4E6" stroke-width="1"/>
+<rect x="28.0" y="426" width="46.0" height="28" rx="5" fill="#EFF6F5" stroke="#D6E4E6" stroke-width="1"/>
+<text x="51" y="445.6" font-size="16" fill="#102C3A" font-weight="bold" text-anchor="middle"><tspan x="51">L1</tspan></text>
+<text x="88" y="446.3" font-size="18" fill="#17323E"><tspan x="88">Data</tspan></text>
+<rect x="308.0" y="410" width="138.0" height="60" rx="5" fill="#FFFFFF" stroke="#D6E4E6" stroke-width="1"/>
+<rect x="452.0" y="410" width="138.0" height="60" rx="5" fill="#FFFFFF" stroke="#D6E4E6" stroke-width="1"/>
+<rect x="596.0" y="410" width="138.0" height="60" rx="5" fill="#FFFFFF" stroke="#D6E4E6" stroke-width="1"/>
+<rect x="740.0" y="410" width="138.0" height="60" rx="5" fill="#FFFFFF" stroke="#D6E4E6" stroke-width="1"/>
+<rect x="884.0" y="410" width="138.0" height="60" rx="5" fill="#FFFFFF" stroke="#D6E4E6" stroke-width="1"/>
+<rect x="1028.0" y="410" width="138.0" height="60" rx="5" fill="#FFFFFF" stroke="#D6E4E6" stroke-width="1"/>
+<rect x="28.0" y="492" width="46.0" height="28" rx="5" fill="#EFF6F5" stroke="#D6E4E6" stroke-width="1"/>
+<text x="51" y="511.6" font-size="16" fill="#102C3A" font-weight="bold" text-anchor="middle"><tspan x="51">F0</tspan></text>
+<text x="88" y="512.3" font-size="18" fill="#17323E"><tspan x="88">Infrastructure</tspan></text>
+<rect x="308.0" y="476" width="138.0" height="60" rx="5" fill="#FFFFFF" stroke="#D6E4E6" stroke-width="1"/>
+<rect x="452.0" y="476" width="138.0" height="60" rx="5" fill="#FFFFFF" stroke="#D6E4E6" stroke-width="1"/>
+<rect x="596.0" y="476" width="138.0" height="60" rx="5" fill="#FFFFFF" stroke="#D6E4E6" stroke-width="1"/>
+<rect x="740.0" y="476" width="138.0" height="60" rx="5" fill="#FFFFFF" stroke="#D6E4E6" stroke-width="1"/>
+<rect x="884.0" y="476" width="138.0" height="60" rx="5" fill="#FFFFFF" stroke="#D6E4E6" stroke-width="1"/>
+<rect x="1028.0" y="476" width="138.0" height="60" rx="5" fill="#FFFFFF" stroke="#D6E4E6" stroke-width="1"/>
+<text x="28" y="592.0" font-size="21" fill="#0E6C6A" font-weight="bold"><tspan x="28">Three lenses</tspan></text>
+<text x="178.402" y="592.0" font-size="16" fill="#58717B" font-style="italic"><tspan x="178.402">Each selected cell is examined through all three lenses.</tspan></text>
+<rect x="28.0" y="608" width="368.0" height="78" rx="7" fill="#EFF6F5" stroke="#D6E4E6" stroke-width="1"/>
+<circle cx="60.0" cy="647" r="17" fill="#FFFFFF" stroke="#148A88" stroke-width="1.75"/>
+<text x="60" y="653.0" font-size="17" fill="#102C3A" font-weight="bold" text-anchor="middle"><tspan x="60">T</tspan></text>
+<text x="90" y="653.0" font-size="17" fill="#17323E"><tspan x="90">Technical security and privacy</tspan></text>
+<rect x="416.0" y="608" width="368.0" height="78" rx="7" fill="#EFF6F5" stroke="#D6E4E6" stroke-width="1"/>
+<circle cx="448.0" cy="647" r="17" fill="#FFFFFF" stroke="#148A88" stroke-width="1.75"/>
+<text x="448" y="653.0" font-size="17" fill="#102C3A" font-weight="bold" text-anchor="middle"><tspan x="448">C</tspan></text>
+<text x="478" y="653.0" font-size="17" fill="#17323E"><tspan x="478">Policy, regulation and governance</tspan></text>
+<rect x="804.0" y="608" width="368.0" height="78" rx="7" fill="#EFF6F5" stroke="#D6E4E6" stroke-width="1"/>
+<circle cx="836.0" cy="647" r="17" fill="#FFFFFF" stroke="#148A88" stroke-width="1.75"/>
+<text x="836" y="653.0" font-size="17" fill="#102C3A" font-weight="bold" text-anchor="middle"><tspan x="836">H</tspan></text>
+<text x="866" y="653.0" font-size="17" fill="#17323E"><tspan x="866">Human oversight and accountability</tspan></text>
+<text x="28" y="738.0" font-size="21" fill="#0E6C6A" font-weight="bold"><tspan x="28">Traceability across engineering decisions</tspan></text>
+<rect x="28.0" y="756" width="129.0" height="70" rx="7" fill="#E2F2F1" stroke="#102C3A" stroke-width="1.5"/>
+<text x="92.5" y="796.4" font-size="15.5" fill="#102C3A" text-anchor="middle"><tspan x="92.5">Threat</tspan></text>
+<line x1="159.0" y1="791" x2="170.0" y2="791" stroke="#102C3A" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="173.0" y="756" width="129.0" height="70" rx="7" fill="#FFFFFF" stroke="#102C3A" stroke-width="1.5"/>
+<text x="237.5" y="796.4" font-size="15.5" fill="#102C3A" text-anchor="middle"><tspan x="237.5">Requirement</tspan></text>
+<line x1="304.0" y1="791" x2="315.0" y2="791" stroke="#102C3A" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="318.0" y="756" width="129.0" height="70" rx="7" fill="#FFFFFF" stroke="#102C3A" stroke-width="1.5"/>
+<text x="382.5" y="796.4" font-size="15.5" fill="#102C3A" text-anchor="middle"><tspan x="382.5">Safeguard</tspan></text>
+<line x1="449.0" y1="791" x2="460.0" y2="791" stroke="#102C3A" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="463.0" y="756" width="129.0" height="70" rx="7" fill="#FFFFFF" stroke="#102C3A" stroke-width="1.5"/>
+<text x="527.5" y="796.4" font-size="15.5" fill="#102C3A" text-anchor="middle"><tspan x="527.5">Implementation</tspan></text>
+<line x1="594.0" y1="791" x2="605.0" y2="791" stroke="#102C3A" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="608.0" y="756" width="129.0" height="70" rx="7" fill="#FFFFFF" stroke="#102C3A" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="672.5" y="786.9" font-size="15" fill="#102C3A" text-anchor="middle"><tspan x="672.5">Human approval,</tspan><tspan x="672.5" dy="18.8">where required</tspan></text>
+<line x1="739.0" y1="791" x2="750.0" y2="791" stroke="#102C3A" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="753.0" y="756" width="129.0" height="70" rx="7" fill="#FFFFFF" stroke="#102C3A" stroke-width="1.5"/>
+<text x="817.5" y="796.4" font-size="15.5" fill="#102C3A" text-anchor="middle"><tspan x="817.5">Validation</tspan></text>
+<line x1="884.0" y1="791" x2="895.0" y2="791" stroke="#102C3A" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="898.0" y="756" width="129.0" height="70" rx="7" fill="#FFFFFF" stroke="#102C3A" stroke-width="1.5"/>
+<text x="962.5" y="786.7" font-size="15.5" fill="#102C3A" text-anchor="middle"><tspan x="962.5">Residual-risk</tspan><tspan x="962.5" dy="19.4">decision</tspan></text>
+<line x1="1029.0" y1="791" x2="1040.0" y2="791" stroke="#102C3A" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="1043.0" y="756" width="129.0" height="70" rx="7" fill="#FFFFFF" stroke="#102C3A" stroke-width="1.5"/>
+<text x="1107.5" y="796.4" font-size="15.5" fill="#102C3A" text-anchor="middle"><tspan x="1107.5">Monitoring</tspan></text>
+<path d="M1107.5,828 V852 H92.5 V831" fill="none" stroke="#102C3A" stroke-width="1.5" stroke-dasharray="6 5" marker-end="url(#ah)"/>
+<text x="600" y="874.0" font-size="16" fill="#58717B" text-anchor="middle"><tspan x="600">Changes trigger reassessment</tspan></text>
+<rect x="28.0" y="892" width="1144.0" height="48" rx="7" fill="#EFF6F5" stroke="#D6E4E6" stroke-width="1"/>
+<text x="600" y="922.0" font-size="17" fill="#102C3A" text-anchor="middle"><tspan x="600">Evidence builds up along the chain and supports assurance</tspan></text>
+</svg>

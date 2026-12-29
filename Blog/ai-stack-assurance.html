@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Connecting security and privacy engineering with assurance across the AI stack - Iraklis Symeonidis</title>
+  <meta name="description" content="A reference view that links the security and privacy decisions made across an AI system, from the first threat to monitoring.">
+
+  <meta property="og:title" content="Connecting security and privacy engineering with assurance across the AI stack">
+  <meta property="og:description" content="A reference view that links the security and privacy decisions made across an AI system, from the first threat to monitoring.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://isymeonidis.github.io/Blog/ai-stack-assurance.html">
+  <meta property="og:image" content="https://isymeonidis.github.io/Files/Isymeonidis_profile_image.jpeg">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="icon" href="../Files/favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://www.ri.se/en/blogpost/connecting-security-and-privacy-engineering-with-assurance-across-the">
+  <meta name="theme-color" content="#EBF5F0">
+  <meta name="color-scheme" content="light dark">
+  <meta name="author" content="Iraklis Symeonidis">
+
+  <link rel="stylesheet" href="../Files/site.css">
+</head>
+
+<body id="top">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="sidebar">
+    <img class="profile-img" decoding="async" width="150" height="150"
+      src="../Files/Isymeonidis_profile_image.jpeg" alt="Portrait of Iraklis Symeonidis">
+    <h1>Iraklis Symeonidis</h1>
+    <p class="sidebar-title">Senior Research Scientist | Cybersecurity Architect</p>
+    <p class="sidebar-affiliation">RISE Research Institutes of Sweden</p>
+    <a class="cv-btn" href="../Files/Iraklis_Symeonidis_CV.pdf" target="_blank" rel="noopener noreferrer">CV (PDF)</a>
+  </header>
+
+  <main id="main" class="content" tabindex="-1">
+    <nav class="tabs" aria-label="Pages">
+      <a href="../index.html">Home</a>
+      <a href="../publications.html">Publications</a>
+      <a href="../blog.html" aria-current="true">Blog</a>
+    </nav>
+
+    <section id="post" class="section">
+      <article class="post">
+        <h2>Connecting security and privacy engineering with assurance across the AI stack</h2>
+        <hr>
+        <p class="pub-meta">16 November 2026 · Iraklis Symeonidis (RISE) · First published on the <a href="https://www.ri.se/en/blogpost/connecting-security-and-privacy-engineering-with-assurance-across-the" target="_blank" rel="noopener noreferrer">RISE blog</a> (<a href="https://www.ri.se/sv/bloggpost/att-bygga-in-och-visa-sakerhet-och-integritetsskydd-i-hela-ai-stacken" hreflang="sv" target="_blank" rel="noopener noreferrer">Swedish version</a>)</p>
+
+        <p class="lead">AI security and privacy depend on decisions made across models, data, infrastructure and organisations. Research at RISE proposes an initial reference view for connecting these decisions throughout the system lifecycle, from identifying risks and designing safeguards to evaluating evidence and assigning responsibility.</p>
+        <p>When a model, dataset or service changes, the people who build, operate and govern the system need to know which security and privacy risks, safeguards and responsibilities to revisit. Existing standards and methods help, but the hard part is connecting them across the system and its lifecycle.</p>
+        <p>My ICSOB 2026 paper proposes an initial reference view organised around three questions:</p>
+        <ul>
+          <li><strong>What must be protected?</strong> Six asset planes: infrastructure; data; models; pipelines and supply chains; services and integrations; and human–AI interfaces.</li>
+          <li><strong>What work is required?</strong> Six phases: requirements; threat and risk analysis; design; implementation; evaluation; and operation with continuous reassessment.</li>
+          <li><strong>Which perspectives matter?</strong> Three lenses: technical security and privacy; policy, regulation and governance; and human oversight and accountability.</li>
+        </ul>
+        <p>The view connects planes, phases and lenses through <strong>traceability across engineering decisions</strong>. Each identified threat should be traceable to a requirement, a safeguard, its implementation, a human approval where one is required, its validation, a decision about the residual risk, and ongoing monitoring. This chain is what assurance rests on: justified confidence, built on evidence, that the system meets its security and privacy requirements, even as it changes.</p>
+        <figure>
+          <a href="ai-stack-reference-view.svg" target="_blank" rel="noopener"><img class="post-img" loading="lazy" decoding="async" width="1200" height="964" src="ai-stack-reference-view.svg" alt="Diagram of the reference view. A grid of six asset planes (rows) by six phases (columns), with one cell marked with the three lenses listed below the grid. Under it, a chain links threat, requirement, safeguard, implementation, human approval where required, validation, residual-risk decision and monitoring, with an arrow from monitoring back to threat."></a>
+          <figcaption>Figure 1. The initial reference view. Asset planes and phases form a grid, each selected cell is examined through three lenses, and traceability links each threat to its monitoring. Select the figure to open it in full size.</figcaption>
+        </figure>
+        <p>Take a model update. The chain might then link provenance requirements, checks against unauthorised model substitution, the test results and the release approval. If the update also changes how personal data are processed, the related privacy risks and safeguards need to be reassessed as well.</p>
+        <p>Teams can already use this initial view to look for missing links in their own AI systems, such as a safeguard that has never been validated, a test with no clear requirement behind it, or a residual risk with no accountable owner. Its usefulness and effectiveness in practice have not yet been evaluated. Experience from real applications will feed into that evaluation and into the next version.</p>
+        <p>The source mapping that accompanies the paper has a separate limitation. It is preliminary, and its coverage judgements need fuller documentation before others can reproduce them independently.</p>
+        <p>I would like to collaborate with practitioners and researchers who want to try the view on their own systems and tell me what works and what needs to change.</p>
+        <p><em>Based on <a href="../index.html#pub-icsob2026-ai-stack">“Toward an Integrated Reference View for Security and Privacy Engineering and Assurance Across the AI Stack”</a>, included in the <a href="https://icsob2026.github.io/program/" target="_blank" rel="noopener noreferrer">ICSOB 2026 programme</a>. <a href="https://www.ri.se/sites/default/files/2026-10/ICSOB2026-5013-main.pdf" target="_blank" rel="noopener noreferrer">Download the presentation (PDF)</a>. Text and figure prepared with AI assistance.</em></p>
+      </article>
+      <p><a href="../blog.html">All blog posts</a></p>
+    </section>
+  </main>
+
+  <a class="back-to-top" href="#top" aria-label="Back to top">Back to top</a>
+
+  <script src="../Files/site.js"></script>
+</body>
+
+</html>

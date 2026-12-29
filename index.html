@@ -1,0 +1,1057 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Iraklis Symeonidis - Senior Research Scientist & Cybersecurity Architect</title>
+  <meta name="description"
+    content="Senior Research Scientist at RISE, Stockholm. I work on securing AI-enabled systems, privacy-enhancing technologies and secure-by-design architectures." />
+
+  <meta property="og:title" content="Iraklis Symeonidis - Senior Research Scientist & Cybersecurity Architect">
+  <meta property="og:description"
+    content="Senior Research Scientist at RISE, Stockholm. I work on securing AI-enabled systems, privacy-enhancing technologies and secure-by-design architectures.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://isymeonidis.github.io/">
+  <meta property="og:image" content="https://isymeonidis.github.io/Files/Isymeonidis_profile_image.jpeg">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="icon" href="Files/favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://isymeonidis.github.io/">
+  <meta name="theme-color" content="#EBF5F0">
+  <meta name="color-scheme" content="light dark">
+  <meta name="author" content="Iraklis Symeonidis">
+  <meta name="keywords"
+    content="cybersecurity, privacy engineering, secure architecture, 5G, 6G, data spaces, ISO 27001, research">
+
+  <link rel="preload" as="image" href="Files/Isymeonidis_profile_image.jpeg">
+
+  <link rel="stylesheet" href="Files/site.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Iraklis Symeonidis",
+    "jobTitle": "Senior Research Scientist & Cybersecurity Architect",
+    "worksFor": { "@type": "Organization", "name": "RISE Research Institutes of Sweden" },
+    "alumniOf": [
+      {"@type":"CollegeOrUniversity","name":"KU Leuven"},
+      {"@type":"CollegeOrUniversity","name":"University of Piraeus"},
+      {"@type":"CollegeOrUniversity","name":"University of the Aegean"}
+    ],
+    "url": "https://isymeonidis.github.io/",
+    "image": "https://isymeonidis.github.io/Files/Isymeonidis_profile_image.jpeg",
+    "sameAs": [
+      "https://www.linkedin.com/in/iraklis-symeonidis/",
+      "https://scholar.google.com/citations?user=CMBbc_kAAAAJ&hl=en",
+      "https://orcid.org/0000-0003-4494-6685",
+      "https://github.com/isymeonidis",
+      "https://www.ri.se/en/person/iraklis-symeonidis"
+    ],
+    "knowsAbout": [
+      "AI security", "Privacy-enhancing technologies", "Federated learning",
+      "Applied cryptography", "Secure-by-design architectures",
+      "Cyber-physical systems", "5G/6G security"
+    ]
+  }
+  </script>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      // === Reconstruct obfuscated email links client-side ===
+      document.querySelectorAll('.obfuscated-email').forEach(function (node) {
+        var user = node.getAttribute('data-user');
+        var domain = node.getAttribute('data-domain');
+        if (!user || !domain) return;
+
+        var email = user + '@' + domain;
+        var link = document.createElement('a');
+        link.href = 'mailto:' + email;
+
+        link.textContent = email;
+
+        node.appendChild(link);
+      });
+    });
+  </script>
+</head>
+
+<body id="top">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <nav class="sidebar" aria-label="Primary">
+    <img class="profile-img" decoding="async" fetchpriority="high" width="150" height="150"
+      src="Files/Isymeonidis_profile_image.jpeg" alt="Portrait of Iraklis Symeonidis">
+    <h1>Iraklis Symeonidis</h1>
+
+    <p class="sidebar-title">Senior Research Scientist | Cybersecurity Architect</p>
+    <p class="sidebar-creds">PhD, MSc, ISO 27001</p>
+    <p class="sidebar-affiliation">
+      <a href="https://www.ri.se/en/person/iraklis-symeonidis" target="_blank" rel="noopener noreferrer"
+        style="color:inherit; text-decoration: none; text-transform:none; font-weight:normal;">
+        RISE Research Institutes of Sweden
+      </a>
+    </p>
+
+    <div class="social-links">
+      <a href="https://www.linkedin.com/in/iraklis-symeonidis-b2129a38/" target="_blank" rel="noopener noreferrer"
+        aria-label="LinkedIn Profile">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" role="img">
+          <title>LinkedIn</title>
+          <path
+            d="M20.5 2h-17A1.5 1.5 0 002 3.5v17A1.5 1.5 0 003.5 22h17a1.5 1.5 0 001.5-1.5v-17A1.5 1.5 0 0020.5 2zM8 19H5v-9h3zM6.5 8.25A1.75 1.75 0 118.25 6.5 1.75 1.75 0 016.5 8.25zM19 19h-3v-4.75c0-1.25-.5-2.25-1.75-2.25S12.75 13 12.75 14.25V19h-3v-9h2.9v1.3a3.1 3.1 0 012.8-1.55C17.45 9.75 19 11.5 19 14.25z" />
+        </svg>
+      </a>
+
+      <a href="https://scholar.google.com/citations?user=CMBbc_kAAAAJ&hl=en" target="_blank" rel="noopener noreferrer"
+        aria-label="Google Scholar Profile">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" role="img">
+          <title>Google Scholar</title>
+          <path
+            d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.241 14.978 9 12 9c-2.977 0-5.548 2.241-6.758 5.269zM12 10c-3.314 0-6 2.686-6 6s2.686 6 6 6 6-2.686 6-6-2.686-6-6-6z" />
+        </svg>
+      </a>
+
+      <a href="https://orcid.org/0000-0003-4494-6685" target="_blank" rel="noopener noreferrer" aria-label="ORCID record">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" role="img">
+          <title>ORCID</title>
+          <path d="M12 0C5.372 0 0 5.372 0 12s5.372 12 12 12 12-5.372 12-12S18.628 0 12 0zM7.369 4.378c.525 0 .947.431.947.947s-.422.947-.947.947a.95.95 0 0 1-.947-.947c0-.525.422-.947.947-.947zm-.722 3.038h1.444v10.041H6.647V7.416zm3.562 0h3.9c3.712 0 5.344 2.653 5.344 5.025 0 2.578-2.016 5.025-5.325 5.025h-3.919V7.416zm1.444 1.303v7.444h2.297c3.272 0 4.022-2.484 4.022-3.722 0-2.016-1.284-3.722-4.097-3.722h-2.222z" />
+        </svg>
+      </a>
+
+      <a href="https://github.com/isymeonidis" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" role="img">
+          <title>GitHub</title>
+          <path
+            d="M12 2A10 10 0 002 12c0 4.42 2.87 8.17 6.84 9.5.5.09.68-.22.68-.49v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.1-.64.35-1.08.63-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.1.39-1.99 1.03-2.69a3.6 3.6 0 01.1-2.64s.84-.27 2.75 1.02a9.58 9.58 0 015 0c1.91-1.29 2.75-1.02 2.75-1.02.3 1.23.14 2.14.1 2.64.64.7 1.03 1.6 1.03 2.69 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.59.69.49A10 10 0 0022 12 10 10 0 0012 2z" />
+        </svg>
+      </a>
+
+    </div>
+
+    <a class="cv-btn" href="Files/Iraklis_Symeonidis_CV.pdf" target="_blank" rel="noopener noreferrer">CV (PDF)</a>
+
+    <p class="updated">Last updated: Dec 2026</p>
+
+    <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Sections</button>
+    <div class="site-nav" id="site-nav">
+      <a href="#about">About</a>
+      <a href="#experience-projects">Experience &amp; Projects</a>
+      <a href="#publications">Publications</a>
+      <a href="#talks">Talks &amp; Media</a>
+      <a href="#academic">Appointments &amp; Service</a>
+      <a href="#teaching">Teaching &amp; Supervision</a>
+      <a href="#education">Education &amp; Certifications</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <main id="main" class="content" tabindex="-1">
+    <nav class="tabs" aria-label="Pages">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="publications.html">Publications</a>
+      <a href="blog.html">Blog</a>
+    </nav>
+
+    <section id="about" class="section">
+      <h2>About</h2>
+      <hr>
+      <p class="about-text">I am a Senior Research Scientist in the Cybersecurity and Resilience unit at RISE Research Institutes of Sweden in Stockholm. My research is on securing AI-enabled systems and AI-in-the-loop integration: threat modelling across the AI stack, privacy-enhancing technologies, and secure-by-design architectures for systems of systems.</p>
+      <p class="about-text">I apply this research in automotive and software-defined vehicles, energy systems, 5G/6G networks and smart-city (data spaces). I lead the security architecture work and a task in the Horizon Europe project TWINLOOP and co-lead Working Group 1 of the COST Action BEiNG-WISE.</p>
+      <p class="about-text">I hold a PhD from COSIC, KU Leuven, where I was supervised by <a href="https://homes.esat.kuleuven.be/~preneel/" target="_blank" rel="noopener noreferrer">Prof. Bart Preneel</a>. Before joining RISE, I was a postdoctoral researcher at KTH Royal Institute of Technology and the University of Luxembourg.</p>
+
+      <div class="box" id="recent">
+        <h3>Recent</h3>
+        <ul>
+          <li><strong>Dec 2026:</strong> Joined <a href="#academic">Digital Futures</a> as a Faculty member</li>
+          <li><strong>Oct 2026:</strong> Two short papers at ICSOB 2026 in Gothenburg: <a href="#pub-icsob2026-ai-stack">security and privacy across the AI stack</a> and <a href="#pub-icsob2026-sdv-digital-twins">security-by-design for multi-digital-twin systems</a></li>
+          <li><strong>Sep 2026:</strong> COST Action <a href="#academic">AI-GUIDE</a> started; I represent Sweden in it</li>
+        </ul>
+      </div>
+
+      <div class="box">
+        <h3>At a glance</h3>
+        <p><strong>Research focus:</strong> Securing AI-enabled systems and AI-in-the-loop integration, threat modelling across the AI stack, privacy-enhancing technologies, applied cryptography, secure-by-design architectures</p>
+        <p><strong>Application domains:</strong> Automotive and software-defined vehicles, energy systems, 5G/6G networks, smart-city data spaces, cloud–edge–IoT, digital twins</p>
+        <p><strong>Roles:</strong> Senior Research Scientist, Security Architecture Lead, Task Leader, Working Group Co-Leader</p>
+        <p><strong>Standards and regulation:</strong> ISO/IEC 27001 (Lead Auditor), NIS2, EU AI Act, GDPR</p>
+        <p><strong>Location:</strong> Stockholm, Sweden</p>
+        <p><strong>Languages:</strong> English (fluent), Greek (native), Swedish (A2)</p>
+      </div>
+
+    </section>
+
+    <section id="experience-projects" class="section">
+      <h2>Experience &amp; Projects</h2>
+      <hr>
+      <ol class="timeline">
+        <li data-start="2022" id="experience-rise">
+          <span class="dot" aria-hidden="true"></span>
+          <div class="box">
+            <details open>
+              <summary class="has-logo">
+                <h3><span class="title-date">2022 - Current</span> · Senior Research Scientist and Cybersecurity Architect - RISE Research Institutes of Sweden (Cybersecurity and Resilience unit)</h3>
+                <img class="title-logo" src="Files/logos/rise.svg" alt="" width="47" height="61">
+              </summary>
+              <div class="box-body">
+                <p>Research on securing AI-enabled systems, privacy-enhancing technologies and secure-by-design architectures. Security architecture and task leadership in European and national projects, listed below.</p>
+                <p><a href="publications.html?card=experience-rise">Publications from this job</a></p>
+              </div>
+            </details>
+          </div>
+          <p class="subprojects-heading">Flagship Projects</p>
+        </li>
+
+        <!--
+  PROJECT TEMPLATE
+  - Give each <li> a UNIQUE id (e.g. project-nexus, project-citcom, project-twinloop).
+  - Use data-start="YYYY" and optional data-end="YYYY" or data-end="YYYY-MM-DD".
+  - Keep current projects first, then finished projects. Within each group, use newest start first.
+  - Use a Finished badge if the end date is unknown.
+  - Keep the visible Contributions paragraph short and keyword-rich for ATS scanning.
+-->
+
+<li data-start="2026" aria-hidden="false" id="project-iris" class="timeline-project rise-project-first">
+  <span class="dot" aria-hidden="false"></span>
+  <div class="when"><time datetime="2026">2026</time></div>
+
+  <div class="box">
+    <details>
+      <summary class="has-logo">
+        <h3><span class="title-date">2026</span> · IRIS - Improving Resilience In energy Systems [Center for Cybersecurity at RISE]</h3>
+        <img class="title-logo logo-photo" src="Files/IRIS_report_cover_thumb.jpg" alt="" width="448" height="176">
+      </summary>
+      <div class="box-body">
+        <p><strong>Area:</strong> Energy Systems, AI in IT/OT</p>
+        <p><strong>Role:</strong> Threat Analysis (WP2), author of deliverable D2.2</p>
+        <p><strong>Contribution:</strong> Analysed how AI enters the IT/OT systems that run heat and power, which security and privacy threats follow, and which controls mitigate them. Presented the results at the project's final webinar (December 2026).</p>
+
+        <p><strong>Funding:</strong> Center for Cybersecurity at RISE (C4CS)</p>
+        <p><strong>Learn more:</strong> <a href="https://www.linkedin.com/feed/update/urn:li:activity:7538494341577695232/" target="_blank" rel="noopener noreferrer">Webinar summary and slides (LinkedIn)</a></p>
+      </div>
+    </details>
+  </div>
+</li>
+
+<li data-start="2025" aria-hidden="false" id="project-twinloop" class="timeline-project">
+  <span class="dot" aria-hidden="false"></span>
+  <div class="when">
+    <time datetime="2025">2025</time> – <span class="badge">Current</span>
+  </div>
+
+  <div class="box">
+    <details>
+      <summary class="has-logo">
+        <h3><span class="title-date">2025 - Current</span> · TWINLOOP - Secure Digital Twin Framework &amp; TwinOps for Software-Defined EVs [Horizon Europe]</h3>
+        <img class="title-logo logo-negative" src="Files/TWINLOOP_LOGO_NEGATIVE.png" alt="" width="1900" height="302">
+      </summary>
+      <div class="box-body">
+        <p><strong>Area:</strong> Automotive</p>
+        <p><strong>Role:</strong> Secure Architecture Lead &amp; Task Leader</p>
+        <p><strong>Contribution:</strong> Designed the secure reference architecture for the Digital Twin / TwinOps lifecycle in Software-Defined Vehicles (SDVs), integrating Zero Trust principles, DevSecOps pipelines, and secure edge-cloud data exchange across automotive ecosystems.</p>
+
+        <p><strong>Partners:</strong> 13 partners across 8 EU member states (industry &amp; research)</p>
+
+        <p><strong>Funding:</strong> Horizon Europe (2ZERO Partnership) - Advanced digital development tools for SDVs -
+          <a href="https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2024-d5-01-05" target="_blank" rel="noopener noreferrer">HORIZON-CL5-2024-D5-01-05</a></p>
+        <p><strong>Budget:</strong> 5.5 M SEK</p>
+        <p><strong>Learn more:</strong>
+          <a href="https://www.twin-loop.eu" target="_blank" rel="noopener noreferrer">twin-loop.eu</a>
+        </p>
+        <p><a href="publications.html?card=project-twinloop">Publications from this project</a></p>
+      </div>
+    </details>
+  </div>
+</li>
+
+<li data-start="2023" aria-hidden="false" id="project-citcom" class="timeline-project">
+  <span class="dot" aria-hidden="false"></span>
+  <div class="when"><time datetime="2023">2023</time> – <span class="badge">Current</span></div>
+
+  <div class="box">
+    <details>
+      <summary class="has-logo">
+        <h3><span class="title-date">2023 - Current</span> · CitCom.ai (AI TEF SCC) [Digital Europe &amp; Vinnova]</h3>
+        <img class="title-logo logo-crop" src="Files/CitCom.png" alt="" width="700" height="400">
+      </summary>
+      <div class="box-body">
+        <p><strong>Area:</strong> Smart Cities, Edge/IoT Platforms</p>
+        <p><strong>Role:</strong> Cybersecurity Architectures, Cyber Resilience &amp; Procurement/Governance</p>
+        <p><strong>Contribution:</strong> Architected security frameworks for smart-city data spaces, enabling trusted cross-organizational data sharing and AI-enabled services across public-sector platforms while strengthening threat modeling and secure-by-design interoperability (MIM6).</p>
+
+        <p><strong>Partners:</strong> 32 partners across 11 EU member states (public sector &amp; research)</p>
+        <p><strong>Funding:</strong> Digital Europe Programme and Vinnova</p>
+        <p><strong>Sweden Budget:</strong> 18 M SEK</p>
+
+        <p><strong>Learn more:</strong>
+          <a href="https://citcomtef.eu/" target="_blank" rel="noopener noreferrer">CitComTEF</a> ·
+          <a href="https://www.ri.se/en/expertise-areas/projects/citcomai-ai-tef-scc" target="_blank" rel="noopener noreferrer">RISE project page</a> ·
+          <a href="https://www.vinnova.se/en/p/citcom.ai/" target="_blank" rel="noopener noreferrer">Vinnova</a>
+        </p>
+
+      </div>
+    </details>
+  </div>
+</li>
+
+<li data-start="2023" aria-hidden="false" id="project-beingwise" class="timeline-project">
+  <span class="dot" aria-hidden="false"></span>
+  <div class="when"><time datetime="2023">2023</time> – <span class="badge">Current</span></div>
+  <div class="box">
+    <details>
+      <summary class="has-logo">
+        <h3><span class="title-date">2023 - Current</span> · BEiNG-WISE - Behavioral Next Generation in Wireless Networks for Cyber Security [COST Action]</h3>
+        <img class="title-logo" src="Files/BEiNG-WISE_logo_300.png" alt="" width="300" height="300">
+      </summary>
+      <div class="box-body">
+        <p><strong>Area:</strong> 6G and Next-Generation Wireless Networks</p>
+        <p><strong>Role:</strong> Working Group 1 Co-Leader (Cybersecurity in Emerging Wireless Communications)</p>
+        <p><strong>Contribution:</strong> Coordinates WG1 contributions to the Action's deliverables; editor of the WG1 white paper (2025); WG1 World Café session (Kaunas, 2026).</p>
+
+        <p><strong>Network:</strong> 120+ participants across 57 countries (COST Action network)</p>
+        <p><strong>Funding:</strong> COST Action (CA22104)</p>
+        <p><strong>Learn more:</strong> <a href="https://beingwise.eu" target="_blank" rel="noopener noreferrer">beingwise.eu</a> · <a href="https://www.cost.eu/actions/CA22104/" target="_blank" rel="noopener noreferrer">COST Action CA22104</a> · <a href="#pub-beingwise-wg1-white-paper">WG1 white paper (2025)</a></p>
+        <p><a href="publications.html?card=project-beingwise">Publications from this project</a></p>
+      </div>
+    </details>
+  </div>
+</li>
+
+        <li data-start="2025" data-end="2026" aria-hidden="false" id="project-nexus" class="timeline-project">
+          <span class="dot" aria-hidden="false"></span>
+          <div class="when">
+            <time datetime="2025">2025</time> – <time datetime="2026">2026</time> <span class="badge">Inactive</span>
+          </div>
+
+          <div class="box">
+            <details>
+
+              <summary class="has-logo">
+                <h3><span class="title-date">2025 - 2026</span> · NexusForum - Research &amp; Innovation Roadmap, Cognitive Computing Continuum [Horizon Europe]</h3>
+                <img class="title-logo" src="Files/NF_logo_small.png" alt="" width="500" height="175">
+              </summary>
+
+              <div class="box-body">
+
+              <p><strong>Area:</strong> Cloud-Edge-IoT, AI/ML, HPC</p>
+              <p><strong>Role:</strong> Working Group Co-Leader &amp; R&amp;I Roadmap Lead</p>
+              <p><strong>Contribution:</strong> Co-led the cybersecurity architecture roadmap for the European cloud-edge-IoT computing continuum, defining resilience principles, secure data processing models, and post-quantum readiness strategies for distributed digital infrastructures.</p>
+
+              <p><strong>Partners:</strong> 7 partners (EU-South Korea collaboration)</p>
+
+              <p><strong>Funding:</strong> Horizon Europe (HORIZON) - Coordination and Support of Cognitive Computing Continuum research and policy (CSA) -
+                <a href="https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2023-data-01-06"
+                  target="_blank" rel="noopener noreferrer">HORIZON-CL4-2023-DATA-01</a>
+              </p>
+
+              <p><strong>Budget:</strong> 7 M SEK</p>
+
+              <p><strong>Learn more:</strong> <a href="https://nexusforum.eu" target="_blank"
+                  rel="noopener noreferrer">NexusForum.eu</a> ·
+
+                <a href="https://eucloudedgeiot.eu/wp-content/uploads/2025/03/NexusForum_R-I_Roadmap-B.pdf"
+                  target="_blank" rel="noopener noreferrer">NexusForum R&amp;I Roadmap (first draft, Mar 2025)</a>
+              </p>
+
+              </div>
+            </details>
+          </div>
+        </li>
+
+<li data-start="2022" data-end="2024" id="project-formas" class="timeline-project rise-project-last">
+  <span class="dot" aria-hidden="false"></span>
+  <div class="when"><time datetime="2022">2022</time> – <time datetime="2024">2024</time></div>
+  <div class="box">
+    <details>
+      <summary class="has-logo">
+        <h3><span class="title-date">2022 - 2024</span> · Data sharing in a digitalised meat supply chain (Datadelning i en digitaliserad köttkedja) [Formas]</h3>
+        <img class="title-logo" src="Files/FORMAS.svg" alt="" width="300" height="42">
+      </summary>
+      <div class="box-body">
+        <p><strong>Area:</strong> Supply Chain Security</p>
+        <p><strong>Role:</strong> Secure Data Architecture</p>
+        <p><strong>Contribution:</strong> Designed security architecture for trusted digital food supply-chain data ecosystems, enabling privacy-preserving data sharing and secure analytics across industrial partners.</p>
+
+        <p><strong>Partners:</strong> Swedish research and industry collaboration</p>
+
+        <p><strong>Funding:</strong> Formas - Swedish Research Council for Sustainable Development</p>
+        <p><strong>Learn more:</strong>
+          <a href="https://www.vr.se/swecris.html?project=2019-02277_Formas#/" target="_blank" rel="noopener noreferrer">Project page</a> ·
+          <a href="https://youtu.be/w6iqCluHEfY?si=4kB5VoiuR4NYF2aJ" target="_blank" rel="noopener noreferrer">YouTube video</a>
+        </p>
+        <p><a href="publications.html?card=project-formas">Publications from this project</a></p>
+      </div>
+    </details>
+  </div>
+</li>
+
+        <li data-start="2020" data-end="2022" id="experience-kth">
+          <span class="dot" aria-hidden="true"></span>
+          <div class="box">
+            <details>
+              <summary class="has-logo">
+                <h3><span class="title-date">2020 - 2022</span> · Postdoctoral Researcher and Teaching Assistant, Networked Systems Security group - KTH Royal Institute of Technology</h3>
+                <img class="title-logo" src="Files/logos/kth.svg" alt="" width="502" height="502">
+              </summary>
+              <div class="box-body">
+                <p>Postdoctoral research on secure and privacy-enhancing vehicular (V2X) access and sharing systems in an SSF-funded project. Output: <a href="#pub-hermes">HERMES</a> (IEEE Internet of Things Journal, 2021). Teaching assistant on the three Networked Systems Security courses; supervised MSc theses.</p>
+                <p><a href="publications.html?card=experience-kth">Publications from this job</a></p>
+              </div>
+            </details>
+          </div>
+        </li>
+
+        <li data-start="2018" data-end="2020" id="experience-ulux">
+          <span class="dot" aria-hidden="true"></span>
+          <div class="box">
+            <details>
+              <summary class="has-logo">
+                <h3><span class="title-date">2018 - 2020</span> · Postdoctoral Researcher, SnT (APSIA group) - University of Luxembourg</h3>
+                <img class="title-logo" src="Files/logos/uni-lu.svg" alt="" width="93" height="56">
+              </summary>
+              <div class="box-body">
+                <p>Postdoctoral research on end-to-end encrypted private messaging in the pEp industrial project: threat analysis and cryptographic design. Outputs: an Internet-Draft at IETF PEARG and a paper at ICISSP 2020. Organised a CPDP 2019 panel on private messaging.</p>
+                <p><a href="publications.html?card=experience-ulux">Publications from this job</a></p>
+              </div>
+            </details>
+          </div>
+        </li>
+
+        <li data-start="2013" data-end="2018" id="experience-kuleuven">
+          <span class="dot" aria-hidden="true"></span>
+          <div class="box">
+            <details>
+              <summary class="has-logo">
+                <h3><span class="title-date">2013 - 2018</span> · PhD Researcher, COSIC - KU Leuven</h3>
+                <img class="title-logo" src="Files/logos/ku-leuven.svg" alt="" width="159" height="57">
+              </summary>
+              <div class="box-body">
+                <p>PhD on privacy-enhancing information sharing, supervised by Prof. Bart Preneel. Analysed how Facebook third-party applications collected data about users' friends (interdependent privacy); the work received <a href="#media">international media coverage</a> in 2018. Designed secure and privacy-preserving car-access and car-sharing protocols (SePCAR, ESORICS 2017) and revocation mechanisms for single sign-on (iMinds industrial project).</p>
+                <p><a href="publications.html?card=experience-kuleuven">Publications from this job</a></p>
+              </div>
+            </details>
+          </div>
+        </li>
+
+        <li data-start="2004" data-end="2011" id="experience-early">
+          <span class="dot" aria-hidden="true"></span>
+          <div class="box">
+            <details>
+              <summary>
+                <h3><span class="title-date">2004 - 2011</span> · Earlier career: web development, teaching and military service</h3>
+              </summary>
+              <div class="box-body">
+                <ul>
+                  <li><strong>2009 - 2011:</strong> Back-end web developer (Drupal, CS-Cart e-commerce) - Starfish Web &amp; Art</li>
+                  <li><strong>2005 - 2011:</strong> Teacher, new technologies and web programming - Ministry of Education / General Secretariat for Lifelong Learning</li>
+                  <li><strong>2004 - 2005:</strong> Military service, telecommunications - Hellenic Armed Forces</li>
+                </ul>
+              </div>
+            </details>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section id="publications" class="section">
+      <h2>Selected Publications</h2>
+      <hr>
+      <p class="pub-meta">
+        See also: <a href="https://scholar.google.com/citations?user=CMBbc_kAAAAJ&hl" target="_blank"
+          rel="noopener noreferrer">Google Scholar</a> ·
+        <a href="https://orcid.org/0000-0003-4494-6685" target="_blank" rel="noopener noreferrer">ORCID</a>
+      </p>
+      <p class="pub-meta">
+        Lead author role in <strong>bold</strong>. All my scientific publications are published under the name <em>Iraklis Symeonidis</em>.
+      </p>
+      <p><a href="publications.html">All publications</a></p>
+
+      <div class="box" id="pub-icsob2026-sdv-digital-twins">
+        <h3>Security-by-design for collaborative multi-digital-twin systems-of-systems in software-defined electric vehicles: a research-in-progress problem landscape (2026)</h3>
+        <p class="pub-meta"><strong>Authors:</strong> <strong>Iraklis Symeonidis</strong>, E. Papatheocharous, R. Jolak, P. Svenson</p>
+        <p class="pub-meta"><strong>Publisher:</strong> <em>International Conference on Software Business (ICSOB 2026)</em> - Short paper</p>
+      </div>
+
+      <div class="box" id="pub-icsob2026-ai-stack">
+        <h3>Toward an integrated reference view for security and privacy engineering and assurance across the AI stack (2026)</h3>
+        <p class="pub-meta"><strong>Authors:</strong> <strong>Iraklis Symeonidis</strong></p>
+        <p class="pub-meta"><strong>Publisher:</strong> <em>International Conference on Software Business (ICSOB 2026)</em> - Short paper</p>
+      </div>
+
+      <div class="box" id="pub-electronics2026-rff">
+        <h3>The dual challenges for radio frequency fingerprinting trustworthiness: feature drift modeling and the privacy imperative for deployable physical layer security (2026)</h3>
+        <p class="pub-meta"><strong>Authors:</strong> M. Harizaj, A. Kara, Iraklis Symeonidis</p>
+        <p class="pub-meta"><strong>Publisher:</strong> <em>MDPI Electronics</em> 15(6):1309</p>
+        <p class="pub-links">
+          <a href="https://doi.org/10.3390/electronics15061309" target="_blank" rel="noopener noreferrer">DOI:10.3390/electronics15061309</a>
+        </p>
+      </div>
+
+      <div class="box">
+        <h3>EFU: Enforcing Federated Unlearning via Functional Encryption (2025)</h3>
+        <p class="pub-meta"><strong>Authors:</strong> Samaneh Mohammadi, Vasileios Tsouvalas, Iraklis Symeonidis, Ali
+          Balador, Tanir Ozcelebi, Francesco Flammini, Nirvana Meratnia</p>
+        <p class="pub-links">
+          <a href="https://dl.acm.org/doi/10.1145/3746252.3761091" target="_blank" rel="noopener noreferrer">ACM
+            CIKM 2025 Proceedings</a> ·
+          <a href="https://doi.org/10.1145/3746252.3761091" target="_blank"
+            rel="noopener noreferrer">DOI:10.1145/3746252.3761091</a>
+        </p>
+      </div>
+
+      <div class="box" id="pub-livestock-data-sharing">
+        <h3>Towards Empowering Stakeholders Through Decentralized Trust and Secure Livestock Data Sharing (2025)</h3>
+        <p class="pub-meta"><strong>Authors:</strong> Abdul Ghafoor, Iraklis Symeonidis, Anna Rydberg,
+          Cecilia Lindahl, Abdul Qadus Abbasi</p>
+        <p class="pub-meta"><strong>Publisher:</strong> <em>MDPI Cryptography Journal</em></p>
+        <p class="pub-links">
+          <a href="https://www.mdpi.com/2410-387X/9/3/52" target="_blank" rel="noopener noreferrer">Cryptography
+            Journal</a> ·
+          <a href="https://doi.org/10.3390/cryptography9030052" target="_blank"
+            rel="noopener noreferrer">DOI:10.3390/cryptography9030052</a>
+        </p>
+      </div>
+
+      <div class="box" id="pub-beingwise-wg1-white-paper">
+        <h3>Emerging Cybersecurity Paradigms in Wireless Networks: Physical Layer Innovation, Trust, and AI-Enhanced
+          Defenses (2025)</h3>
+        <p class="pub-meta"><strong>Editors:</strong> <strong>Iraklis Symeonidis</strong>, Valeria Loscri (BEiNG-WISE
+          WG1 White Paper)</p>
+        <p class="pub-meta"><strong>Publisher:</strong> BEiNG-WISE (COST Action CA22104) - White Paper</p>
+        <p class="pub-links">
+          <a href="https://www.cost.eu/actions/CA22104/#tabs+Name:Working%20Groups%20and%20Membership" target="_blank"
+            rel="noopener noreferrer">Project page</a> ·
+          <a href="https://zenodo.org/records/16405222" target="_blank" rel="noopener noreferrer">Zenodo</a> ·
+          <a href="https://doi.org/10.5281/zenodo.16405222" target="_blank"
+            rel="noopener noreferrer">DOI:10.5281/zenodo.16405222</a>
+        </p>
+      </div>
+
+      <div class="box">
+        <h3>Interdisciplinary Security Aspects of Next-Generation Wireless Networks and Systems. BEiNG-WISE: State of
+          Research and Future Research Steps (2025)</h3>
+        <p class="pub-meta"><strong>Editors:</strong> Valeria Loscri, Iraklis Symeonidis, Martin Griesbacher,
+          Virginie Deniau, Davide Andreoletti, Alessandro Chiumento, Vesna Dimitrova, Isabella Corradini, Hartmut Aden,
+          Marcel Moritz</p>
+        <p class="pub-meta"><strong>Publisher:</strong> BEiNG-WISE (COST Action CA22104) - Report</p>
+        <p class="pub-links">
+          <a href="https://beingwise.eu/wp-content/uploads/2025/02/BEiNGWISE___1st_year_deliverable.pdf" target="_blank"
+            rel="noopener noreferrer">Report (PDF)</a> ·
+          <a href="https://doi.org/10.4393/opushwr-4464" target="_blank"
+            rel="noopener noreferrer">DOI:10.4393/opushwr-4464</a>
+        </p>
+      </div>
+
+      <div class="box">
+        <h3>Drowsiness and Fatigue Recognition Systems for Connected Vehicles, 6G and the EU AI Act (2025)</h3>
+        <p class="pub-meta"><strong>Authors:</strong> Ana Ferreira, Başak Ozan Özparlak, Hartmut Aden, Iraklis
+          Symeonidis, Mehmet Çetin, Eirini Kanaki, Periklis Chatzimisios</p>
+        <p class="pub-meta"><strong>Publisher:</strong> <em>IEEE EuCNC/6G Summit</em></p>
+        <p class="pub-links">
+          <a href="https://ieeexplore.ieee.org/document/11037012" target="_blank" rel="noopener noreferrer">IEEE
+            EuCNC/6G Summit</a> ·
+          <a href="https://doi.org/10.1109/EuCNC/6GSummit63408.2025.11037012" target="_blank"
+            rel="noopener noreferrer">DOI:10.1109/EuCNC/6GSummit63408.2025.11037012</a>
+        </p>
+      </div>
+
+      <div class="box" id="pub-hermes">
+        <h3>HERMES: Scalable, Secure, and Privacy-Enhancing Vehicle Access System (2021)</h3>
+        <p class="pub-meta"><strong>Authors:</strong> <strong>Iraklis Symeonidis</strong>, Dragos Rotaru, Mustafa A.
+          Mustafa, Bart Mennink, Bart Preneel, Panos Papadimitratos</p>
+        <p class="pub-meta"><strong>Publisher:</strong> <em>IEEE Internet of Things Journal</em></p>
+        <p class="pub-links">
+          <a href="https://ieeexplore.ieee.org/document/9477257" target="_blank" rel="noopener noreferrer">IEEE Internet
+            of Things Journal</a> ·
+          <a href="https://doi.org/10.1109/JIOT.2021.3094930" target="_blank"
+            rel="noopener noreferrer">DOI:10.1109/JIOT.2021.3094930</a>
+        </p>
+      </div>
+
+      <div class="box">
+        <h3>Collateral damage of Facebook third-party applications: a comprehensive study (2018)</h3>
+        <p class="pub-meta"><strong>Authors:</strong> <strong>Iraklis Symeonidis</strong>, Gergely Biczók, Fatemeh
+          Shirazi, Cristina Pérez-Solà, Jessica Schroers, Bart Preneel</p>
+        <p class="pub-meta"><strong>Publisher:</strong> <em>Elsevier Computers &amp; Security</em></p>
+        <p class="pub-links">
+          <a href="https://www.sciencedirect.com/science/article/pii/S016740481830302X" target="_blank"
+            rel="noopener noreferrer">Computers &amp; Security</a> ·
+          <a href="https://doi.org/10.1016/j.cose.2018.03.015" target="_blank"
+            rel="noopener noreferrer">DOI:10.1016/j.cose.2018.03.015</a>
+        </p>
+      </div>
+    </section>
+
+    <section id="talks" class="section">
+      <h2>Talks &amp; Media</h2>
+      <hr>
+      <h3>Talks and Presentations (selection)</h3>
+      <ul>
+        <li><strong>2026:</strong> “<a href="https://www.linkedin.com/feed/update/urn:li:activity:7538494341577695232/" target="_blank" rel="noopener noreferrer">Energy systems: cyber threats with AI integration</a>” - <a href="#project-iris">IRIS</a> webinar “AI i framtidens energisystem”, RISE</li>
+        <li><strong>2026:</strong> Two short papers, on <a href="#pub-icsob2026-ai-stack">the AI stack</a> and <a href="#pub-icsob2026-sdv-digital-twins">multi-digital-twin systems</a> - <a href="https://icsob2026.github.io/program/" target="_blank" rel="noopener noreferrer">ICSOB 2026</a>, Gothenburg, Sweden</li>
+        <li><strong>2026:</strong> “Cybersecurity &amp; Cyber-Resilience Priorities in the EU ecosystem”, and moderator of the panel “6G and future networks” - <a href="https://eucloudedgeiot.eu/event/nexusforum-eu-south-korea-digital-convergence-week-2026/" target="_blank" rel="noopener noreferrer">NexusForum EU–South Korea Digital Convergence Week</a>, Yonsei University, Incheon, South Korea</li>
+        <li><strong>2025:</strong> “<a href="https://www.youtube.com/watch?v=V_qVlKABNos" target="_blank" rel="noopener noreferrer">NexusForum Talks: Cybersecurity</a>”, public webinar with Arthur van der Wees - EUCloudEdgeIoT</li>
+        <li><strong>2023:</strong> <a href="https://www.linkedin.com/posts/iraklis-symeonidis-b2129a38_cybersecurity-in-critical-infrastructures-activity-7135576782878953473-ayoN" target="_blank" rel="noopener noreferrer">Invited talk</a> - <a href="https://www.ntnu.edu/norcics/news" target="_blank" rel="noopener noreferrer">NTNU-CCIS and SFI NORCICS joint conference</a>, Trondheim, Norway</li>
+        <li><strong>2021:</strong> “<a href="https://www.youtube.com/watch?v=7orVXDF8vnM" target="_blank" rel="noopener noreferrer">Engineering Privacy for Vehicle-to-Cloud Infrastructure</a>” - invited talk, Privacy Engineering Group</li>
+        <li><strong>2020:</strong> “<a href="https://www.edps.europa.eu/press-publications/press-news/videos/ipen-online-workshop-stefano-leucci-iraklis-symeonidis_en" target="_blank" rel="noopener noreferrer">Digital communications and encryption at the time of Covid19: a legal-tech approach</a>”, with Stefano Leucci - IPEN online workshop, EDPS</li>
+        <li><strong>2019:</strong> “<a href="https://datatracker.ietf.org/doc/minutes-106-pearg/" target="_blank" rel="noopener noreferrer">Privacy and Security Threat Analysis for Private Messaging</a>” - IETF 106, privacy research group (PEARG), Singapore</li>
+        <li><strong>2019:</strong> “<a href="https://www.linkedin.com/feed/update/urn:li:share:6517361488292904960/" target="_blank" rel="noopener noreferrer">Privacy Threat Modeling</a>” - invited talk, MEDUP meeting at IETF 104, Prague, Czech Republic</li>
+        <li><strong>2019:</strong> <a href="https://www.linkedin.com/feed/update/urn:li:share:6500019577987170304/" target="_blank" rel="noopener noreferrer">Privacy threats and privacy by design</a> - invited talk, Luxembourg Legal Hackers kick-off meeting</li>
+        <li><strong>2019:</strong> “<a href="https://events.manchester.ac.uk/event/event:vsl-jrhomcd7-q6xve3/analysis-and-design-of-secure-and-privacyenhancing-information-sharing-systems-the-case-of-facebook-and-car-sharing" target="_blank" rel="noopener noreferrer">Privacy-enhancing Sharing Platforms</a>” - invited talk, University of Manchester</li>
+        <li><strong>2018:</strong> “Privacy in Car Sharing Systems” - invited talk, <a href="https://edps.europa.eu/data-protection/our-work/ipen/ipen-privacy-engineering-workshop-2018_en" target="_blank" rel="noopener noreferrer">IPEN Workshop</a>, EDPS</li>
+        <li><strong>2018:</strong> “Privacy-Preserving Information Sharing” - invited talk, Chinese Academy of Sciences</li>
+        <li><strong>2017:</strong> “<a href="http://www.hit.bme.hu/~buttyan/atnc/#20170216-Symeonidis" target="_blank" rel="noopener noreferrer">Car sharing without a physical key: a security and privacy perspective</a>” - invited talk, CrySyS Lab @ BME</li>
+      </ul>
+
+      <h3 id="media">Media coverage (March 2018)</h3>
+      <p>During the Cambridge Analytica scandal in March 2018, journalists covered our research on how Facebook apps
+        could collect data about the friends of people who installed them. Read more in <a href="Blog/fb_collateral_dmg.html">Collateral Damage of Facebook Third-Party Applications</a>.</p>
+      <ul>
+        <li><strong>Wired:</strong> <a href="https://www.wired.com/story/facebook-privacy-setting-doesnt-do-anything/"
+            target="_blank" rel="noopener noreferrer">The Facebook Privacy Setting That Doesn’t Do Anything at All</a></li>
+        <li><strong>NBC News:</strong> <a
+            href="https://www.nbcnews.com/tech/social-media/researchers-say-it-was-easy-take-people-s-data-facebook-n858701"
+            target="_blank" rel="noopener noreferrer">Researchers say it was easy to take people’s data from
+            Facebook</a></li>
+        <li><strong>The Atlantic:</strong> <a
+            href="https://www.theatlantic.com/technology/archive/2018/03/facebook-cambridge-analytica/555866/"
+            target="_blank" rel="noopener noreferrer">What Took Facebook So Long?</a></li>
+        <li><strong>France24:</strong> <a
+            href="https://www.france24.com/fr/20180320-cambridge-analytica-scandale-effet-facebook-vie-privee-zuckerberg-trump"
+            target="_blank" rel="noopener noreferrer">Cambridge Analytica : le scandale qui fait trembler l’empire
+            Facebook</a></li>
+      </ul>
+      <details>
+        <summary>More coverage (6)</summary>
+        <ul>
+          <li><strong>Medium (Tow Center):</strong> <a
+              href="https://medium.com/tow-center/the-graph-api-key-points-in-the-facebook-and-cambridge-analytica-debacle-b69fe692d747"
+              target="_blank" rel="noopener noreferrer">The Graph API: key points in the Facebook and Cambridge Analytica
+              debacle</a></li>
+          <li><strong>Cadena SER:</strong> <a
+              href="https://cadenaser.com/ser/2018/03/22/ciencia/1521704072_349964.html" target="_blank"
+              rel="noopener noreferrer">Cambridge Analytica: efectos y alcance</a></li>
+          <li><strong>Népszava:</strong> <a href="https://nepszava.hu/1155869_zuckerberg-banja-perek-ele-nez-a-facebook-guru"
+              target="_blank" rel="noopener noreferrer">Zuckerberg bíróság előtt a Facebook-ügyekben</a></li>
+          <li><strong>COSIC blog:</strong> <a
+              href="https://www.esat.kuleuven.be/cosic/blog/collateral-damage-of-facebook-apps/" target="_blank"
+              rel="noopener noreferrer">Collateral damage of Facebook apps</a></li>
+          <li><strong>CrySyS Lab blog:</strong> <a
+              href="https://blog.crysys.hu/2018/03/interdependent-privacy-in-effect-the-collateral-damage-of-third-party-apps-on-facebook/"
+              target="_blank" rel="noopener noreferrer">Interdependent privacy and third-party apps on Facebook</a></li>
+          <li><strong>iAfrikan:</strong> <a
+              href="https://www.iafrikan.com/2018/03/26/the-collateral-damage-of-third-party-apps-on-facebook/"
+              target="_blank" rel="noopener noreferrer">Collateral damage of third-party apps on Facebook (republished)</a></li>
+        </ul>
+      </details>
+    </section>
+
+    <section id="academic" class="section">
+      <h2>Appointments &amp; Academic Service</h2>
+      <hr>
+
+      <h3>Appointments and memberships</h3>
+      <ul>
+        <li><a href="https://www.digitalfutures.kth.se/" target="_blank" rel="noopener noreferrer">Digital Futures Faculty member</a> (since 2026): cross-disciplinary research centre jointly established by KTH Royal Institute of Technology, Stockholm University and RISE</li>
+        <li>Management Committee member for Sweden, <a href="https://e-services.cost.eu/action/CA22104/participants" target="_blank" rel="noopener noreferrer">COST Action CA22104 - BEiNG-WISE</a>: Behavioral Next Generation in Wireless Networks for Cyber Security</li>
+        <li>Management Committee member for Sweden, <a href="https://e-services.cost.eu/action/CA25157/participants" target="_blank" rel="noopener noreferrer">COST Action CA25157 - AI-GUIDE</a>: AI-Governance, Use, and Impact for a Dynamic European R&amp;I Ecosystem</li>
+      </ul>
+
+      <h3>Reviewing and programme committees</h3>
+      <p><strong>Journals:</strong></p>
+      <ul>
+        <li><a href="https://www.computer.org/csdl/journal/tq" target="_blank" rel="noopener noreferrer">IEEE Transactions on Dependable and Secure Computing</a> (2026)</li>
+        <li><a href="https://www.sciencedirect.com/journal/computers-and-security" target="_blank" rel="noopener noreferrer">Computers &amp; Security</a> (2019, 2020, 2021)</li>
+        <li><a href="https://www.computer.org/csdl/magazine/sp" target="_blank" rel="noopener noreferrer">IEEE Security &amp; Privacy</a> (2021)</li>
+        <li><a href="https://ieee-iotj.org/" target="_blank" rel="noopener noreferrer">IEEE IoT</a> (2021, 2025)</li>
+        <li><a href="https://www.comsoc.org/publications/magazines/ieee-network" target="_blank" rel="noopener noreferrer">IEEE Network Magazine</a> (2026)</li>
+        <li><a href="https://www.sciencedirect.com/journal/neural-networks" target="_blank" rel="noopener noreferrer">Neural Networks (Elsevier journals)</a> (2026)</li>
+        <li><a href="https://dl.acm.org/journal/tweb" target="_blank" rel="noopener noreferrer">ACM Transactions on the Web</a> (2020)</li>
+        <li><a href="https://www.comsoc.org/publications/journals/ieee-ojcoms" target="_blank" rel="noopener noreferrer">IEEE OJ-COMS</a> (2025)</li>
+        <li><a href="https://link.springer.com/journal/12095" target="_blank" rel="noopener noreferrer">Cryptography and Communications (Springer)</a> (2025, 2026)</li>
+        <li><a href="https://www.mdpi.com/journal/jcp" target="_blank" rel="noopener noreferrer">Journal of Cybersecurity and Privacy</a> (2021)</li>
+      </ul>
+      <p><strong>Conferences and workshops:</strong></p>
+      <ul>
+        <li><a href="https://petsymposium.org/2024/" target="_blank" rel="noopener noreferrer">PoPETS</a> (2019, 2020, 2022, 2023, 2024)</li>
+        <li><a href="https://dpm.dcs.bbk.ac.uk/DPM2019/" target="_blank" rel="noopener noreferrer">DPM workshop @ ESORICS</a> (2019)</li>
+        <li><a href="https://www.ares-conference.eu" target="_blank" rel="noopener noreferrer">ARES 2026 (PQ-ReadySec)</a> (2026)</li>
+        <li><a href="https://www.cpdpconferences.org/recap-2025" target="_blank" rel="noopener noreferrer">CPDP</a> (2019, 2025)</li>
+        <li><a href="https://icissp.scitevents.org/?y=2018" target="_blank" rel="noopener noreferrer">ICISSP</a> (2016, 2017, 2018)</li>
+        <li><a href="https://ict2026thessaloniki.org" target="_blank" rel="noopener noreferrer">IEEE International Conference on Telecommunications (ICT)</a> (2026)</li>
+        <li><a href="https://swc-ieee-2026.github.io/workshops/nextgen-xdv/" target="_blank" rel="noopener noreferrer">Secure &amp; Privacy Trusted NextGen-XDV Mobility (IEEE SWC 2026)</a> (2026)</li>
+        <li><a href="https://dgsociety.org/egov-2026/" target="_blank" rel="noopener noreferrer">EGOV 2026 - PC Member (Smart Cities)</a> (2026)</li>
+        <li><a href="https://icsob2026.github.io" target="_blank" rel="noopener noreferrer">ICSOB 2026</a> (2026)</li>
+        <li><a href="https://www.crisis-conference.fr/" target="_blank" rel="noopener noreferrer">CRiSIS</a> (2019)</li>
+        <li><a href="https://fmics.inria.fr/" target="_blank" rel="noopener noreferrer">FMICS</a> (2020)</li>
+        <li><a href="https://secitc.eu/" target="_blank" rel="noopener noreferrer">SECITC</a> (2018)</li>
+      </ul>
+
+      <h3>Event organisation</h3>
+      <ul>
+        <li><strong>2026:</strong> <a href="https://ict2026thessaloniki.org/special-sessions/" target="_blank" rel="noopener noreferrer">Special session “Trustworthiness in Joint Sensing and Communication: Technical, Human and Legal Dimensions for 6G”</a> at IEEE ICT 2026, Thessaloniki, Greece (co-organiser)</li>
+        <li><strong>2024:</strong> <a href="https://www.linkedin.com/events/openindustrydayon5g-6g7218592035530825729/comments/" target="_blank" rel="noopener noreferrer">Open Industry Day on 5G/6G: use-cases, cyber-resilience and sustainability</a></li>
+        <li><strong>2019:</strong> <a href="https://www.linkedin.com/posts/iraklis-symeonidis_cpdp-dataprotection-privatemessaging-activity-6627834663140503553-1M5Y" target="_blank" rel="noopener noreferrer">CPDP Event: “Private messaging: why should you care?”</a></li>
+      </ul>
+
+      <h3 id="research_visits">Research visits and collaborations</h3>
+      <ul>
+        <li><strong>2020:</strong> COSIC@KU Leuven - Research visit on secure V2X systems and privacy-preserving off-chain
+          smart contract protocols (FNR INTER / FWO proposal collaboration).</li>
+        <li><strong>2019:</strong> DCS@University of Manchester - Research visit on secure V2X systems.</li>
+        <li><strong>2019:</strong> FCA Bank (Turin, Italy) - Industry collaboration discussions on secure vehicular
+          sharing systems.</li>
+        <li><strong>2017:</strong> CrySyS Lab @ BME - Research visit on interdependent privacy in Facebook apps (FWO
+          research-visit grant).</li>
+      </ul>
+    </section>
+
+    <section id="teaching" class="section">
+      <h2>Teaching &amp; Supervision</h2>
+      <hr>
+      <ol class="timeline">
+        <li data-start="2022" data-closed>
+          <span class="dot" aria-hidden="true"></span>
+          <div class="when"><time datetime="2022">2022</time> – <span class="badge">Current</span></div>
+          <div class="box">
+            <h3>PhD Supervision</h3>
+            <div class="box-body">
+              <ul>
+                <li><strong>PhD co-supervisor (now informal mentor)</strong> - S. Mohammadi, industrial PhD, RISE and Mälardalen University: privacy-preserving federated learning (ACM CIKM 2025, IJCNN 2025)</li>
+              </ul>
+            </div>
+          </div>
+        </li>
+
+        <li data-start="2024" data-end="2024">
+          <span class="dot" aria-hidden="true"></span>
+          <div class="when"><time datetime="2024">2024</time></div>
+          <div class="box">
+            <h3>PhD External reviewer / examiner </h3>
+            <div class="box-body">
+              <ul>
+                <li> 2024: Rauli Kaksonen, "Transparent and tool-driven security assessment for sustainable IoT
+                  cybersecurity", University of Oulu, Finland</li>
+                <li> 2025: Liu Shuaishuai, "Interdependent Privacy: Modeling, Measurement, and Mitigation", Budapest
+                  University of Technology and Economics, Hungary</li>
+              </ul>
+            </div>
+          </div>
+        </li>
+
+        <li data-start="2020" data-end="2022">
+          <span class="dot" aria-hidden="true"></span>
+          <div class="when"><time datetime="2020">2020</time> – <time datetime="2022">2022</time></div>
+          <div class="box">
+            <h3>Teaching Assistant</h3>
+            <div class="box-body">
+              <ul>
+                <li><strong>NSS@KTH</strong>
+                  <ul>
+                    <li><strong>Networked Systems Security (NSS):</strong> Fundamentals of secure modern networked
+                      systems</li>
+                    <li><strong>Building NSS (BNSS):</strong> Implementation of secure networked systems</li>
+                    <li><strong>Advanced NSS (ANSS):</strong> Engineering of emerging secure networked infrastructures
+                    </li>
+                  </ul>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </li>
+
+        <li data-start="2015" data-end="2022">
+          <span class="dot" aria-hidden="true"></span>
+          <div class="when"><time datetime="2015">2015</time> – <time datetime="2022">2022</time></div>
+          <div class="box">
+            <h3>MSc Thesis Supervision</h3>
+            <div class="box-body">
+              <ul>
+                <li><strong>NSS@KTH</strong>
+                  <ul>
+                    <li>2021–2022: A. Kotsias - “Layer 2 Smart Contracts for Secure Vehicular-Sharing Systems”</li>
+                    <li>2020–2021: S. Rabat - “Encrypted Documents Retrieval from the Cloud with Searchable
+                      Encryption”</li>
+                    <li>2021: J. Shan - “Secure Vehicular Sharing Systems Implementation”</li>
+                  </ul>
+                </li>
+                <li><strong>COSIC@KU Leuven</strong>
+                  <ul>
+                    <li>2019–2020: D. De Troch - “dPACE: A Decentralized Privacy-Preserving, yet Accountable Car
+                      Sharing Environment”</li>
+                    <li>2017–2018: A. Madhusudan - “Applying Smart Contracts to Secure Car Sharing Systems”</li>
+                    <li>2017–2018: D. Reardon - “Prevalence of Device Fingerprinting in Browser Extensions”</li>
+                    <li>2016–2017: S. Dhooghe - “Applying Multiparty Computation to Car Access Provision”</li>
+                    <li>2015–2016: T. Bertels - “Design of a Pairing Protocol for the AR.Drone 2.0”</li>
+                    <li>2015–2016: K. Domin - “Security Analysis of the Drone Communication Protocol: Fuzzing the
+                      MAVLink Protocol”</li>
+                  </ul>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </li>
+
+        <li data-start="2005" data-end="2011">
+          <span class="dot" aria-hidden="true"></span>
+          <div class="when"><time datetime="2005">2005</time> – <time datetime="2011">2011</time></div>
+          <div class="box">
+            <h3>Educator &amp; Instructor</h3>
+            <div class="box-body">
+              <ul>
+                <li><strong>Ministry of Education, Police Academy, Lifelong
+                    Learning</strong>
+                  <ul>
+                    <li><strong>Web Programming:</strong> PHP, SQL, and web technologies</li>
+                    <li><strong>Application Development:</strong> Algorithmic logic and programming, university entrance
+                      prep</li>
+                    <li><strong>ICT Technologies:</strong> CS principles, mathematics, ICT-enhanced learning</li>
+                    <li><strong>Microsoft Office Suite:</strong> Training &amp; certification (Police Academy &amp;
+                      private sector)</li>
+                  </ul>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section id="education" class="section">
+      <h2>Education &amp; Certifications</h2>
+      <hr>
+      <ul>
+        <li>PhD, Privacy-Preserving Systems Architectures - KU Leuven, Belgium. Thesis:
+          <a href="https://lirias.kuleuven.be/1662383" target="_blank" rel="noopener noreferrer">“Analysis and Design of Privacy-Enhancing Information Sharing Systems”</a>
+          (Supervisor: <a href="https://homes.esat.kuleuven.be/~preneel/" target="_blank" rel="noopener noreferrer">Prof. Bart Preneel</a>)</li>
+        <li>MSc, <a href="https://cybersecurity.ds.unipi.gr/en/" target="_blank" rel="noopener noreferrer">Digital Systems Security</a> - University of Piraeus, Greece.
+          Thesis: “Privacy-preserving Reputation System for Online Social Networks” (Supervisor: <a href="https://homes.esat.kuleuven.be/~preneel/" target="_blank" rel="noopener noreferrer">Prof. Bart Preneel</a>, ESAT COSIC)</li>
+        <li>Diploma, <a href="https://www.icsd.aegean.gr/?lang=en" target="_blank" rel="noopener noreferrer">Information &amp; Communication Systems Engineering</a> - University of the Aegean, Greece.
+          Thesis: “Open Architecture for Connection Control Management on Wireless-ATM Networks” (Supervisor: <a
+            href="https://icsd.aegean.gr/profile/51?lang=en" target="_blank" rel="noopener noreferrer">Prof. Georgios Kormentzas</a>; collaboration with NCSR “Demokritos”)</li>
+      </ul>
+
+      <h3 id="certifications">Certifications &amp; Training (selection)</h3>
+      <ul>
+        <li>ISO/IEC 27001:2005 Lead Auditor - <a href="https://www.tuv-nord.com/irca/en/courses/iso-27001-lead-auditor-training-course/" target="_blank" rel="noopener noreferrer">TÜV NORD</a>, Athens, Greece</li>
+        <li>Advanced Cybersecurity Course - <a href="https://encs.eu/training/red-team-blue-team-training/" target="_blank" rel="noopener noreferrer">ENCS</a>, The Hague, Netherlands</li>
+        <li>Secure Application Development - <a href="https://secappdev.org/previous/handouts-2014/" target="_blank" rel="noopener noreferrer">SecAppDev</a>, Leuven, Belgium</li>
+        <li>Modern pedagogical and teaching methods in primary education - <a href="https://pph-augustinum.at/kph-ist-pph/" target="_blank" rel="noopener noreferrer">Institute der KPH Graz</a>, Austria</li>
+      </ul>
+    </section>
+
+    <section id="personal_interests" class="section">
+      <h2>Personal Interests</h2>
+      <hr>
+      <ul>
+        <li><strong>Orfeas Choir:</strong> Greek repertoire, Bass voice, Board Member - Stockholm, Sweden
+          <a href="https://orfeas.se" target="_blank" rel="noopener noreferrer">[Website]</a>
+        </li>
+        <li><strong>Aerial Photography &amp; Editing:</strong>
+          <a href="https://www.instagram.com/aion_canvas/" target="_blank" rel="noopener noreferrer">@aion_canvas</a> (Instagram)
+        </li>
+        <li><strong>First Aid:</strong> National Center for Emergency Assistance training (2011)</li>
+        <li><strong>Pool Lifeguard:</strong> Certified by Hellenic School Lifeguard (2009)</li>
+        <li><strong>Athlete:</strong> Former Water Polo &amp; Volleyball</li>
+        <li><strong>Student Union:</strong> Board Member, <a href="https://icsd.aegean.gr?lang=en" target="_blank" rel="noopener noreferrer" aria-label="ICSE Student Association, University of the Aegean">ICSE</a> (2000–2002)</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <hr>
+      <p>You can reach me via email at:</p>
+      <ul>
+        <li><span class="obfuscated-email" data-user="iraklis.symeonidis" data-domain="ri.se" data-label="RISE email"></span></li>
+        <li><span class="obfuscated-email" data-user="hsimeoni" data-domain="gmail.com" data-label="Personal email"></span></li>
+      </ul>
+      <ul>
+        <li><strong>Phone:</strong> <a href="tel:+46730774352">+46 73-077 43 52</a></li>
+        <li><strong>Location:</strong> Isafjordsgatan 22, 16440 Kista, Stockholm, Sweden</li>
+        <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/iraklis-symeonidis/"
+            target="_blank" rel="noopener noreferrer">Iraklis Symeonidis</a></li>
+        <li><strong>RISE Profile:</strong> <a href="https://www.ri.se/en/person/iraklis-symeonidis" target="_blank"
+            rel="noopener noreferrer">RISE Webpage</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <a class="back-to-top" href="#top" aria-label="Back to top">Back to top</a>
+
+  <script src="Files/site.js"></script>
+  <script>
+    // ===== UPDATED: Title-only collapse (now general) =====
+    (function setupTitleOnlyCollapse() {
+
+      function parseEndDate(li) {
+        // Priority: data-end attribute -> any <time datetime> inside .when with second time -> fallback null
+        const dataEnd = li.getAttribute('data-end');
+        if (dataEnd) {
+          // Accept formats: YYYY or YYYY-MM-DD or full ISO
+          if (/^\d{4}$/.test(dataEnd)) {
+            // year-only -> treat as end of that year
+            return new Date(Number(dataEnd), 11, 31, 23, 59, 59);
+          }
+          const d = new Date(dataEnd);
+          if (!isNaN(d)) return d;
+        }
+
+        // Look for multiple <time datetime> inside .when: if there are two, second is end
+        const when = li.querySelector('.when');
+        if (when) {
+          const times = when.querySelectorAll('time[datetime]');
+          if (times.length === 2) {
+            const dt = new Date(times[1].getAttribute('datetime'));
+            if (!isNaN(dt)) return dt;
+          } else if (times.length === 1) {
+            // single time - treat as start only -> no end
+          }
+        }
+        return null; // no explicit end date -> treat as ongoing
+      }
+
+      const projects = Array.from(document.querySelectorAll('#experience-projects > .timeline > .timeline-project'));
+      const orderedProjects = projects.map(project => {
+        const when = project.querySelector(':scope > .when');
+        const status = (project.dataset.status || when?.querySelector('.badge')?.textContent || '').trim();
+        const finished = Boolean(parseEndDate(project)) || /^(finished|completed|ended|inactive)$/i.test(status);
+        const start = project.dataset.start || when?.querySelector('time')?.dateTime || '';
+        return { project, finished, start };
+      }).sort((a, b) => Number(a.finished) - Number(b.finished) || b.start.localeCompare(a.start));
+
+      // Move only project cards. Keep project links, disclosures and employment entries intact.
+      const lastProject = projects[projects.length - 1];
+      const nextEntry = lastProject?.nextSibling;
+      const needsReorder = orderedProjects.some(({ project }, i) => project !== projects[i]);
+      orderedProjects.forEach(({ project }, i) => {
+        project.classList.toggle('rise-project-first', i === 0);
+        project.classList.toggle('rise-project-last', i === projects.length - 1);
+        if (needsReorder) lastProject.parentElement.insertBefore(project, nextEntry);
+      });
+
+      document.querySelectorAll('.timeline > li').forEach(li => {
+        const box = li.querySelector(':scope > .box');
+        if (!box) return;
+        const status = (li.querySelector(':scope > .when .badge')?.textContent || '').trim();
+        // Projects and entries marked data-closed start closed; other entries start open while they are current
+        const startsClosed = li.matches('.timeline-project, [data-closed]');
+        const shouldBeOpen = !startsClosed && !parseEndDate(li) && !/^(finished|completed|ended|inactive)$/i.test(status);
+
+        // If already converted (contains details), skip conversion but still adjust collapsed state
+        const existingDetails = box.querySelector(':scope > details');
+        if (existingDetails) {
+          existingDetails.open = shouldBeOpen;
+          li.classList.toggle('collapsed', !shouldBeOpen);
+          // ensure toggle event keeps class in sync
+          existingDetails.addEventListener('toggle', () => {
+            li.classList.toggle('collapsed', !existingDetails.open);
+          });
+          return;
+        }
+
+        const h3 = box.querySelector('h3');
+        if (!h3) return;
+
+        // Create <details> and move H3 into <summary>
+        const details = document.createElement('details');
+        const summary = document.createElement('summary');
+        summary.appendChild(h3); // move the existing H3 into summary
+        details.appendChild(summary);
+
+        // Ensure body exists and holds the rest of the content
+        let body = box.querySelector('.box-body');
+        if (!body) {
+          body = document.createElement('div');
+          body.className = 'box-body';
+          // Move remaining nodes into body
+          Array.from(box.childNodes).forEach(node => {
+            if (node !== details && node.nodeType === 1 && node.tagName !== 'H3') {
+              body.appendChild(node);
+            }
+          });
+        }
+
+        // If body is empty (defensive), clone remaining nodes
+        if (!body.hasChildNodes()) {
+          Array.from(box.childNodes).forEach(node => {
+            if (node !== details && node !== summary) {
+              body.appendChild(node.cloneNode(true));
+            }
+          });
+        }
+
+        details.appendChild(body);
+
+        // Rebuild the box
+        box.innerHTML = '';
+        box.appendChild(details);
+
+        details.open = shouldBeOpen;
+        li.classList.toggle('collapsed', !shouldBeOpen);
+
+        // Keep class in sync on toggle
+        details.addEventListener('toggle', () => {
+          li.classList.toggle('collapsed', !details.open);
+        });
+      });
+
+    })();
+
+    // Closing the RISE entry also hides the projects listed under it
+    (function () {
+      var rise = document.querySelector('#experience-rise > .box > details');
+      if (!rise) return;
+      var projects = document.querySelectorAll('#experience-rise > .subprojects-heading, #experience-projects .timeline-project');
+      function sync() {
+        projects.forEach(function (el) { el.hidden = !rise.open; });
+      }
+      sync();
+      rise.addEventListener('toggle', sync);
+    })();
+
+    // Links from the other pages can point at a job or project card: open it
+    (function () {
+      const card = document.getElementById(location.hash.slice(1));
+      const details = card && card.querySelector(':scope > .box > details');
+      if (details) details.open = true;
+    })();
+
+    (function () {
+      var btn = document.querySelector('.nav-toggle'), nav = document.getElementById('site-nav');
+      if (!btn || !nav) return;
+      btn.addEventListener('click', function () {
+        var open = nav.classList.toggle('is-open');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+      nav.addEventListener('click', function (e) {
+        if (e.target.tagName === 'A') {
+          nav.classList.remove('is-open');
+          btn.setAttribute('aria-expanded', 'false');
+        }
+      });
+    })();
+
+    (function () {
+      var links = Array.prototype.slice.call(document.querySelectorAll('.site-nav a[href^="#"]'));
+      if (!links.length) return;
+      function mark() {
+        var current = links[0];
+        links.forEach(function (a) {
+          var section = document.getElementById(a.getAttribute('href').slice(1));
+          if (section && section.getBoundingClientRect().top <= window.innerHeight * 0.3) current = a;
+        });
+        if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) current = links[links.length - 1];
+        links.forEach(function (a) {
+          if (a === current) a.setAttribute('aria-current', 'location');
+          else a.removeAttribute('aria-current');
+        });
+      }
+      mark();
+      window.addEventListener('scroll', mark, { passive: true });
+      window.addEventListener('resize', mark);
+    })();
+  </script>
+</body>
+
+</html>

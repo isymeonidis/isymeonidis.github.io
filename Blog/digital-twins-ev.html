@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Secure collaboration between multi-digital twins in electric vehicles - Iraklis Symeonidis</title>
+  <meta name="description" content="Who is responsible for security when digital twins run by different companies shape the same decision in an electric vehicle?">
+
+  <meta property="og:title" content="Secure collaboration between multi-digital twins in electric vehicles">
+  <meta property="og:description" content="Who is responsible for security when digital twins run by different companies shape the same decision in an electric vehicle?">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://isymeonidis.github.io/Blog/digital-twins-ev.html">
+  <meta property="og:image" content="https://isymeonidis.github.io/Files/Isymeonidis_profile_image.jpeg">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="icon" href="../Files/favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://isymeonidis.github.io/Blog/digital-twins-ev.html">
+  <meta name="theme-color" content="#EBF5F0">
+  <meta name="color-scheme" content="light dark">
+  <meta name="author" content="Iraklis Symeonidis">
+
+  <link rel="stylesheet" href="../Files/site.css">
+</head>
+
+<body id="top">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="sidebar">
+    <img class="profile-img" decoding="async" width="150" height="150"
+      src="../Files/Isymeonidis_profile_image.jpeg" alt="Portrait of Iraklis Symeonidis">
+    <h1>Iraklis Symeonidis</h1>
+    <p class="sidebar-title">Senior Research Scientist | Cybersecurity Architect</p>
+    <p class="sidebar-affiliation">RISE Research Institutes of Sweden</p>
+    <a class="cv-btn" href="../Files/Iraklis_Symeonidis_CV.pdf" target="_blank" rel="noopener noreferrer">CV (PDF)</a>
+  </header>
+
+  <main id="main" class="content" tabindex="-1">
+    <nav class="tabs" aria-label="Pages">
+      <a href="../index.html">Home</a>
+      <a href="../publications.html">Publications</a>
+      <a href="../blog.html" aria-current="true">Blog</a>
+    </nav>
+
+    <section id="post" class="section">
+      <article class="post">
+        <h2>Secure collaboration between multi-digital twins in electric vehicles</h2>
+        <hr>
+        <p class="pub-meta">28 October 2026 · Iraklis Symeonidis (RISE) · Short version of the post on the <a href="https://www.ri.se/en/blogpost/secure-collaboration-between-multi-digital-twins-in-electric-vehicles" target="_blank" rel="noopener noreferrer">RISE blog</a></p>
+
+        <p class="lead">An electric vehicle can rely on several digital twins at once, run by different companies. When they shape the same decision, someone has to answer for the security of the whole.</p>
+        <img class="post-illustration" decoding="async" width="320" height="180" src="thumbs/digital-twins.svg" alt="Illustration: a car and its digital twin, connected to battery and charging services through a lock.">
+        <p>Take charging. The best time and way to charge depend on the battery, the next trip and the temperature, and no single twin knows all three. The carmaker, the battery supplier, the charging operator and the software provider may each hold one piece.</p>
+        <p>This dependence is also the risk. One manipulated battery model can mislead another company’s service, and the error can travel on to the charging decision. Securing each twin separately does not settle who checks shared data, who may refuse it and who steps in when something looks wrong.</p>
+        <h3>Four open problems</h3>
+        <ul>
+          <li><strong>Scope:</strong> knowing which twins, services, components and organisations are connected, and who controls each one.</li>
+          <li><strong>Responsibility:</strong> dividing security requirements, monitoring and incident response between organisations.</li>
+          <li><strong>Propagation:</strong> working out how one compromised part affects the others, and in the end the vehicle.</li>
+          <li><strong>Assessment:</strong> judging the security of the whole, which today’s frameworks cover only in parts.</li>
+        </ul>
+        <p>The paper behind the post sketches six layers for this analysis, from infrastructure up to governance between organisations. It is a first proposal and has not been evaluated yet.</p>
+        <p>Paper: <a href="../index.html#pub-icsob2026-sdv-digital-twins">ICSOB 2026</a>, with Efi Papatheocharous, Rodi Jolak and Pontus Svenson. Project: <a href="../index.html#project-twinloop">TWINLOOP</a>.</p>
+        <p class="pub-links">Full post on the RISE blog: <a href="https://www.ri.se/en/blogpost/secure-collaboration-between-multi-digital-twins-in-electric-vehicles" target="_blank" rel="noopener noreferrer">English</a> · <a href="https://www.ri.se/sv/fordon-och-framtidens-transport/elektromobilitet/bloggpost/sakert-samarbete-mellan-multi-digitala" hreflang="sv" target="_blank" rel="noopener noreferrer">Swedish</a></p>
+      </article>
+      <p><a href="../blog.html">All blog posts</a></p>
+    </section>
+  </main>
+
+  <a class="back-to-top" href="#top" aria-label="Back to top">Back to top</a>
+
+  <script src="../Files/site.js"></script>
+</body>
+
+</html>
